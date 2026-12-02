@@ -1,0 +1,35 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #213832;
+  background: #f4f6f2;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+header, main, footer { max-width: 68rem; width: calc(100% - 4rem); margin-inline: auto; }
+header, footer { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+header { padding: 2rem 0 1.35rem; border-bottom: 2px solid #243e36; }
+.wordmark { font: 600 1.4rem Georgia, serif; letter-spacing: -.045em; }
+.desk, footer { font-size: .875rem; }
+main { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(2rem, 6vw, 6rem); padding: clamp(3rem, 9vw, 7rem) 0; }
+h1 { font: normal clamp(3rem, 5.6vw, 5.2rem)/1.02 Georgia, serif; letter-spacing: -.055em; margin: 0; }
+h1 em { font-weight: 400; color: #397260; }
+.intro p { font-size: 1.125rem; line-height: 1.65; max-width: 21rem; margin: 1.5rem 0 0; }
+form { background: #fff; border: 1px solid #ccd6cd; border-radius: .6rem; padding: clamp(1.25rem, 3vw, 2.25rem); box-shadow: 0 5px 20px #16332408; }
+label { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; font-size: 1rem; font-weight: 650; margin-bottom: .55rem; }
+label span, small { color: #53655c; font-size: .875rem; font-weight: 400; }
+textarea { width: 100%; display: block; font: inherit; line-height: 1.5; padding: .85rem; border: 1px solid #a5b3aa; border-radius: .3rem; color: inherit; background: #fcfdfa; resize: vertical; min-height: 5rem; }
+textarea::placeholder { color: #617269; opacity: 1; }
+small { display: block; margin: .55rem 0 1.6rem; line-height: 1.45; }
+button { display: block; margin-top: 1.3rem; padding: .85rem 1.75rem; font: 600 1rem/1.25 "Segoe UI", Arial, sans-serif; color: #fff; background: #193d38; border: 0; border-radius: .3rem; cursor: pointer; }
+button:hover { background: #2c554a; }
+:focus-visible { outline: 3px solid #33775f; outline-offset: 3px; }
+footer { border-top: 1px solid #becbbf; padding: 1.1rem 0 2rem; color: #52655a; }
+@media (max-width: 44rem) {
+  header, main, footer { width: calc(100% - 2.25rem); }
+  header { padding-top: 1.3rem; }
+  main { grid-template-columns: 1fr; padding: 2rem 0; gap: 1.6rem; }
+  h1 br { display: none; }
+  .intro p { max-width: 34rem; margin-top: .75rem; font-size: 1rem; }
+  button { width: 100%; }
+}
