@@ -1,35 +1,15 @@
-:root {
-  color-scheme: light;
-  font-family: "Segoe UI", Arial, sans-serif;
-  color: #213832;
-  background: #f4f6f2;
-}
-* { box-sizing: border-box; }
-body { margin: 0; }
-header, main, footer { max-width: 68rem; width: calc(100% - 4rem); margin-inline: auto; }
-header, footer { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
-header { padding: 2rem 0 1.35rem; border-bottom: 2px solid #243e36; }
-.wordmark { font: 600 1.4rem Georgia, serif; letter-spacing: -.045em; }
-.desk, footer { font-size: .875rem; }
-main { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(2rem, 6vw, 6rem); padding: clamp(3rem, 9vw, 7rem) 0; }
-h1 { font: normal clamp(3rem, 5.6vw, 5.2rem)/1.02 Georgia, serif; letter-spacing: -.055em; margin: 0; }
-h1 em { font-weight: 400; color: #397260; }
-.intro p { font-size: 1.125rem; line-height: 1.65; max-width: 21rem; margin: 1.5rem 0 0; }
-form { background: #fff; border: 1px solid #ccd6cd; border-radius: .6rem; padding: clamp(1.25rem, 3vw, 2.25rem); box-shadow: 0 5px 20px #16332408; }
-label { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; font-size: 1rem; font-weight: 650; margin-bottom: .55rem; }
-label span, small { color: #53655c; font-size: .875rem; font-weight: 400; }
-textarea { width: 100%; display: block; font: inherit; line-height: 1.5; padding: .85rem; border: 1px solid #a5b3aa; border-radius: .3rem; color: inherit; background: #fcfdfa; resize: vertical; min-height: 5rem; }
-textarea::placeholder { color: #617269; opacity: 1; }
-small { display: block; margin: .55rem 0 1.6rem; line-height: 1.45; }
-button { display: block; margin-top: 1.3rem; padding: .85rem 1.75rem; font: 600 1rem/1.25 "Segoe UI", Arial, sans-serif; color: #fff; background: #193d38; border: 0; border-radius: .3rem; cursor: pointer; }
-button:hover { background: #2c554a; }
-:focus-visible { outline: 3px solid #33775f; outline-offset: 3px; }
-footer { border-top: 1px solid #becbbf; padding: 1.1rem 0 2rem; color: #52655a; }
-@media (max-width: 44rem) {
-  header, main, footer { width: calc(100% - 2.25rem); }
-  header { padding-top: 1.3rem; }
-  main { grid-template-columns: 1fr; padding: 2rem 0; gap: 1.6rem; }
-  h1 br { display: none; }
-  .intro p { max-width: 34rem; margin-top: .75rem; font-size: 1rem; }
-  button { width: 100%; }
-}
+:root{color-scheme:light;--ink:#242121;--muted:#635e5c;--paper:#f7f5f0;--wine:#922638;--line:#d8d2c9;font-family:"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}body{margin:0}header,main,footer{width:min(75rem,calc(100% - 6rem));margin-inline:auto}.mast,footer{display:flex;align-items:center;justify-content:space-between}
+.mast{min-height:5.5rem;border-bottom:1px solid var(--line)}.mast img{display:block;width:9rem;height:auto;max-height:2.7rem;object-fit:contain;object-position:left}.mast-label,.eyebrow{font-size:.78rem;font-weight:650;letter-spacing:.17em;text-transform:uppercase}.mast-label{color:#5e5350}
+main{display:grid;grid-template-columns:.94fr 1.06fr;margin-block:2.5rem;min-height:36rem;border:1px solid var(--line);background:#fffdf9;box-shadow:0 .5rem 2rem #3e272109}
+.cover{position:relative;isolation:isolate;overflow:hidden;color:white;display:flex;align-items:flex-end;min-width:0;background:#292426}.photo,.frame{position:absolute;inset:0;z-index:-1}
+.photo{background:linear-gradient(180deg,#221e1e0d 10%,#1e18204a 48%,#201419dc 100%),url("studio.webp") center center / cover no-repeat}.frame{inset:1.3rem;border:1px solid #ffffff44;pointer-events:none}
+.cover-copy{padding:clamp(2.5rem,4.4vw,4.2rem);width:100%}.eyebrow{display:flex;align-items:center;gap:.8rem;color:#f1e7de}.eyebrow:before{content:"";width:2.5rem;height:2px;background:#d99995}
+h1,h2,blockquote{font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif}h1{font-size:clamp(4.4rem,6.8vw,7.25rem);letter-spacing:-.065em;line-height:.88;font-weight:400;margin:1.05rem 0 0}h1 em{color:#f3dfcb;font-weight:400}
+.sheet{min-width:0;display:grid;align-items:center}.sheet-inner{padding:clamp(1.75rem,4.1vw,4rem)}h2{font-size:clamp(2.1rem,3.25vw,3.5rem);font-weight:500;line-height:1.07;letter-spacing:-.055em;margin:0}.intro{font-size:1.04rem;line-height:1.55;color:var(--muted);max-width:37ch;margin:.8rem 0 1.8rem}
+label{display:flex;align-items:baseline;gap:.65rem;margin:1.2rem 0 .55rem;font-weight:650;font-size:.98rem}label span{font-weight:400;color:var(--muted);font-size:.85rem}textarea{display:block;width:100%;resize:vertical;min-height:4.5rem;border:1px solid #bdb7af;border-radius:5px;background:#fffefa;color:var(--ink);font:inherit;line-height:1.5;padding:.8rem 1rem}textarea::placeholder{color:#776f67;opacity:1}.privacy{color:var(--muted);font-size:.85rem;line-height:1.4;margin:.75rem 0 1.45rem}
+button{border:0;border-radius:5px;min-height:3rem;padding:.8rem 1.9rem;background:var(--wine);color:white;font:600 1rem/1.3 "Segoe UI",Arial,sans-serif;cursor:pointer}button:hover{background:#741e2c}button:disabled{opacity:.65;cursor:wait}:focus-visible{outline:3px solid #a64b4e;outline-offset:3px}#notice{color:var(--wine);font-size:.95rem;line-height:1.45;margin:.8rem 0 0}#notice:empty{display:none}[hidden]{display:none!important}
+.seal{display:grid;place-items:center;width:3rem;height:3rem;border-radius:50%;background:#e9efdf;color:#35503c;font-size:1.5rem;margin-bottom:1.5rem}blockquote{font-size:1.2rem;line-height:1.5;border-left:2px solid #cba195;margin:1.5rem 0 2rem;padding-left:1rem;overflow-wrap:anywhere;white-space:pre-wrap}
+footer{border-top:1px solid var(--line);padding:1.1rem 0 1.7rem;font-size:.85rem;color:var(--muted)}footer a{color:inherit;text-underline-offset:.2em}
+@media(max-width:48rem){header,main,footer{width:calc(100% - 2rem)}.mast{min-height:4.15rem}.mast img{width:7.6rem}.mast-label{font-size:.71rem}main{grid-template-columns:1fr;margin-block:1rem;min-height:0}.cover{min-height:10rem}.photo{background-position:50% 47%}.frame{inset:.65rem}.cover-copy{padding:1.5rem}.eyebrow{font-size:.7rem}h1{font-size:3.5rem;margin:.55rem 0 0}h1 br{display:none}h1 br:after{content:" "}.sheet-inner{padding:1.5rem}.intro{margin:.65rem 0 1.25rem}button{width:100%}footer{padding:.9rem 0 1.3rem}}
+@media(max-width:25rem){header,main,footer{width:calc(100% - 1.25rem)}.sheet-inner{padding:1.15rem}.cover{min-height:8rem}h1{font-size:2.8rem}}

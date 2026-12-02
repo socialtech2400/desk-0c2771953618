@@ -2,29 +2,49 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow,noarchive">
   <meta name="referrer" content="no-referrer">
-  <meta name="theme-color" content="#193d38">
-  <title>Video ideas · Yang Law Offices</title>
+  <meta name="theme-color" content="#f7f5f0">
+  <title>Video desk · Yang Law Offices</title>
   <link rel="stylesheet" href="style.css">
+  <script src="desk.js" defer></script>
 </head>
 <body>
-  <header><span class="wordmark">Yang Law Offices</span><span class="desk">Video desk</span></header>
+  <header class="mast"><img src="wordmark.png" alt="Yang Law Offices"><span class="mast-label">Editorial studio</span></header>
   <main>
-    <div class="intro">
-      <h1>What should we<br>cover <em>next?</em></h1>
-      <p>A question you hear often, a headline that caught your eye, or something you wish more people understood.</p>
-    </div>
-    <form method="post" action="https://docs.google.com/forms/d/e/1FAIpQLSftS44u-km4T2-bviTu5aEA24iywlJTODYF54Eyi6AFA51DDw/formResponse" accept-charset="UTF-8">
-      <label for="topic">Video idea</label>
-      <textarea id="topic" name="entry.1735756625" rows="4" required aria-describedby="privacy" placeholder="What question would you like to answer?"></textarea>
-      <small id="privacy">Please leave out client names and identifying details.</small>
-      <label for="notes">Angle or reference <span>Optional</span></label>
-      <textarea id="notes" name="entry.2133604166" rows="3" placeholder="Add a detail, paste a link, or share what sparked the idea."></textarea>
-      <button type="submit">Send idea</button>
-    </form>
+    <section class="cover" aria-labelledby="cover-title">
+      <div class="photo" aria-hidden="true"></div>
+      <div class="frame" aria-hidden="true"></div>
+      <div class="cover-copy"><span class="eyebrow">Video desk</span><h1 id="cover-title">The next <br><em>short.</em></h1></div>
+    </section>
+    <section class="sheet" aria-labelledby="form-title">
+      <div class="sheet-inner">
+        <div id="compose">
+          <h2 id="form-title">Pitch a video idea</h2>
+          <p class="intro">A question you keep hearing or a headline worth explaining. A sentence is enough.</p>
+          <form id="pitch">
+            <label for="topic">What should we cover?</label>
+            <textarea id="topic" name="topic" required maxlength="1600" rows="4" placeholder="What happens to a house bought before marriage?"></textarea>
+            <label for="notes">Angle or reference <span>Optional</span></label>
+            <textarea id="notes" name="notes" maxlength="2200" rows="3" placeholder="Add a detail, a link, or what sparked the idea."></textarea>
+            <div hidden><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+            <p class="privacy">Keep client names and identifying details out of your pitch.</p>
+            <noscript>Enable JavaScript to send your idea.</noscript>
+            <button type="submit" disabled>Send idea</button>
+            <p id="notice" role="status"></p>
+          </form>
+        </div>
+        <div id="receipt" hidden>
+          <div class="seal" aria-hidden="true">✓</div>
+          <h2 tabindex="-1">Idea received.</h2>
+          <p class="intro">Your pitch is in the production inbox for review.</p>
+          <blockquote id="sent-topic"></blockquote>
+          <button id="again" type="button">Add another idea</button>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer>Yang Law Offices <span>Editorial desk</span></footer>
+  <footer><span>Yang Law Offices</span><a href="https://video-desk-0c277195.mixedchub2.chatgpt.site/inbox">Team inbox</a></footer>
 </body>
 </html>
